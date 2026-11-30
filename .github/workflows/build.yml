@@ -111,6 +111,14 @@ jobs:
       - uses: actions/download-artifact@v4
       - uses: softprops/action-gh-release@v2
         with:
+          # 0.2 shows this under "What's new" before updating
+          body: |
+            ## The OpenJK-rpmod Updater has been retired
+
+            From Nov 29th 2026, OpenJK-rpmod is part of the RPMod Launcher, as an asset you can download and update through the official RPMod Launcher, following its 0.5.2 update. From this day the OpenJK-rpmod Updater no longer works: this last version only shows this notice.
+
+            - **Windows:** update the RPMod Launcher to version 0.5.2 or newer with the web installer from the [RPMod website](https://rpmod.jediholo.net/), and keep using the Launcher from then on.
+            - **Linux and macOS:** use RPMod's `RPMod-Updater.sh` script, which does the same thing. It's in the `rpmod` folder of your GameData. If you don't have it, take it from the Linux bundle on the [RPMod website](https://rpmod.jediholo.net/) (for macOS too). From that `rpmod` folder, run `./RPMod-Updater.sh`.
           files: |
             windows/OpenJK-rpmod-Updater.exe
             linux/OpenJK-rpmod-Updater-linux.tar.gz
